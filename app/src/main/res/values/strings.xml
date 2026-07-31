@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Practice2</string>
+    <string name="new_note">New Note</string>
+    <string name="view_note">View Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="how_it_works">How it works</string>
+    <string name="about">About</string>
+    <string name="point_1">Create notes using the + button</string>
+    <string name="point_2">Notes are saved automatically on your device</string>
+    <string name="point_3">Use search to quickly find notes by title or content</string>
+    <string name="point_4">Tap a note to edit and swipe to delete it</string>
+    <string name="your_data">Your data</string>
+    <string name="info">All notes are stored locally on your device. No internet connection or account is required.</string>
+    <string name="Note_Title">Notes</string>
+    <string name="save_note">Save this note so you can access it later?</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Are you sure you want\n to delete this note ?</string>
+    <string name="discard">Discard</string>
+    <string name="keep">Keep</string>
+    <string name="Title_Or_Content">Title or Content must be present</string>
+    <string name="ok">OK</string>
+    <string name="keep_editing">Keep Editing</string>
+    <string name="discard_changes">Are you sure you want to discard changes ?</string>
+    <string name="delete_this_note">Delete this note?</string>
+    <string name="empty_note_list">Create Your First Note!!</string>
+    <string name="search_your_notes">Search your notes</string>
+    <string name="file_not_found">File not found. Try searching again</string>
+    <string name="search_hint">Search by the keyword...</string>
+</resources>
